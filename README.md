@@ -28,9 +28,3 @@
 - **Machine Learning** — supervised & unsupervised learning
 - **Deep Learning** — neural networks, image processing, audio processing
 - **Web development** — building web apps with Django, JavaScript, HTML & CSS
-
----
-
-<p align="center">
-  <a href="mailto:neginsrv33@gmail.com">neginsrv33@gmail.com</a> · <i>Thanks for stopping by!</i> 🌿
-</p>
